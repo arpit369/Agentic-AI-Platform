@@ -1,0 +1,175 @@
+// paper & background
+$paper: #ffffff;
+
+// primary - Modern purple/lavender theme for Agentic AI Platform
+$primaryLight: #f3f0ff;
+$primaryMain: #8b5cf6;
+$primaryDark: #7c3aed;
+$primary200: #c4b5fd;
+$primary800: #6d28d9;
+
+// secondary - Complementary purple tones
+$secondaryLight: #faf5ff;
+$secondaryMain: #a855f7;
+$secondaryDark: #9333ea;
+$secondary200: #d8b4fe;
+$secondary800: #7e22ce;
+
+// success Colors - Modern green
+$successLight: #dcfce7;
+$success200: #86efac;
+$successMain: #22c55e;
+$successDark: #16a34a;
+
+// error - Modern red
+$errorLight: #fef2f2;
+$errorMain: #ef4444;
+$errorDark: #dc2626;
+
+// orange - Modern orange
+$orangeLight: #fff7ed;
+$orangeMain: #f97316;
+$orangeDark: #ea580c;
+
+// teal - Modern teal for accents
+$tealLight: #ccfbf1;
+$tealMain: #14b8a6;
+$tealDark: #0d9488;
+
+// warning - Modern amber
+$warningLight: #fffbeb;
+$warningMain: #f59e0b;
+$warningDark: #d97706;
+
+// grey - Refined grays for better contrast
+$grey50: #f9fafb;
+$grey100: #f3f4f6;
+$grey200: #e5e7eb;
+$grey300: #d1d5db;
+$grey400: #9ca3af;
+$grey500: #6b7280;
+$grey600: #4b5563;
+$grey700: #374151;
+$grey900: #111827;
+
+// transparent
+$transparent: #ffffff00;
+
+// ==============================|| DARK THEME VARIANTS ||============================== //
+
+// paper & background - Modern dark theme
+$darkBackground: #0f0f23;
+$darkPaper: #1a1a2e;
+
+// dark 800 & 900
+$darkLevel1: #16213e; // level 1
+$darkLevel2: #0e3460; // level 2
+
+// primary dark - Purple theme for dark mode
+$darkPrimaryLight: #2d1b69;
+$darkPrimaryMain: #4c1d95;
+$darkPrimaryDark: #1e1b69;
+$darkPrimary200: #a78bfa;
+$darkPrimary800: #312e81;
+
+// secondary dark
+$darkSecondaryLight: #581c87;
+$darkSecondaryMain: #8b5cf6;
+$darkSecondaryDark: #c4b5fd;
+$darkSecondary200: #6b21a8;
+$darkSecondary800: #4c1d95;
+
+// text variants - Better contrast for dark mode
+$darkTextTitle: #f8fafc;
+$darkTextPrimary: #e2e8f0;
+$darkTextSecondary: #94a3b8;
+
+// ==============================|| JAVASCRIPT ||============================== //
+
+:export {
+    // paper & background
+    paper: $paper;
+
+    // primary
+    primaryLight: $primaryLight;
+    primary200: $primary200;
+    primaryMain: $primaryMain;
+    primaryDark: $primaryDark;
+    primary800: $primary800;
+
+    // secondary
+    secondaryLight: $secondaryLight;
+    secondary200: $secondary200;
+    secondaryMain: $secondaryMain;
+    secondaryDark: $secondaryDark;
+    secondary800: $secondary800;
+
+    // success
+    successLight: $successLight;
+    success200: $success200;
+    successMain: $successMain;
+    successDark: $successDark;
+
+    // error
+    errorLight: $errorLight;
+    errorMain: $errorMain;
+    errorDark: $errorDark;
+
+    // orange
+    orangeLight: $orangeLight;
+    orangeMain: $orangeMain;
+    orangeDark: $orangeDark;
+
+    // orange
+    tealLight: $tealLight;
+    tealMain: $tealMain;
+    tealDark: $tealDark;
+
+    // warning
+    warningLight: $warningLight;
+    warningMain: $warningMain;
+    warningDark: $warningDark;
+
+    // grey
+    grey50: $grey50;
+    grey100: $grey100;
+    grey200: $grey200;
+    grey300: $grey300;
+    grey400: $grey400;
+    grey500: $grey500;
+    grey600: $grey600;
+    grey700: $grey700;
+    grey900: $grey900;
+
+    // ==============================|| DARK THEME VARIANTS ||============================== //
+
+    // paper & background
+    darkPaper: $darkPaper;
+    darkBackground: $darkBackground;
+
+    // dark 800 & 900
+    darkLevel1: $darkLevel1;
+    darkLevel2: $darkLevel2;
+
+    // text variants
+    darkTextTitle: $darkTextTitle;
+    darkTextPrimary: $darkTextPrimary;
+    darkTextSecondary: $darkTextSecondary;
+
+    // primary dark
+    darkPrimaryLight: $darkPrimaryLight;
+    darkPrimaryMain: $darkPrimaryMain;
+    darkPrimaryDark: $darkPrimaryDark;
+    darkPrimary200: $darkPrimary200;
+    darkPrimary800: $darkPrimary800;
+
+    // secondary dark
+    darkSecondaryLight: $darkSecondaryLight;
+    darkSecondaryMain: $darkSecondaryMain;
+    darkSecondaryDark: $darkSecondaryDark;
+    darkSecondary200: $darkSecondary200;
+    darkSecondary800: $darkSecondary800;
+
+    // transparent
+    transparent: $transparent;
+}
